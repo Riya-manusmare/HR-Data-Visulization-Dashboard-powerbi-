@@ -72,8 +72,10 @@ The dataset contains employee information such as:
 * Recruitment Source
 * Absences
 * Attrition Status
+Dashboard Preview
+<img width="2141" height="1191" alt="Screenshot 2026-01-22 200951" src="https://github.com/user-attachments/assets/dd03835d-991e-4a23-b929-5ddc432ec95f" />
 
----
+* ---
 
 ## 🚀 Outcome
 
